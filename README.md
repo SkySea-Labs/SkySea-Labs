@@ -2,8 +2,7 @@
 
 # SkySea
 
-**AI systems, research & products**  
-*Build. Test. Understand.*
+**AI systems, research & products**
 
 **I chase the almost impossible**
 
