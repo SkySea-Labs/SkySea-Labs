@@ -4,7 +4,7 @@ Created with the built-in Imagegen tool. The profile artwork is a creative brand
 
 ## Banner — current selection
 
-File: `skysea-banner.png`
+Published file: `skysea-banner-final.png` (same final artwork as `skysea-banner.png`)
 
 Edited using the built-in Imagegen tool to remove the subtitle and display only the exact word **SkySea**. The user explicitly requested replacement of the previous banner. The existing night-sky, ocean, constellation, and luminous wave composition is retained.
 
