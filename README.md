@@ -1,4 +1,4 @@
-<img src="./assets/skysea-banner.png" alt="SkySea — night sky over a luminous ocean" width="100%">
+<img src="./assets/skysea-banner-final.png" alt="SkySea — night sky over a luminous ocean" width="100%">
 
 # SkySea
 
