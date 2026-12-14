@@ -2,11 +2,13 @@
 
 Created with the built-in Imagegen tool. The profile artwork is a creative brand asset, not a technical diagram or evidence of model performance.
 
-## Banner — selected
+## Banner — current selection
 
 File: `skysea-banner.png`
 
-Use case: logo-brand. Asset type: wide GitHub profile banner for SkySea, an individual AI builder/researcher's evolving portfolio. Create a polished imaginative scientific identity, not a startup advertisement. Wide panoramic horizontal composition approximately 3:1. A deep midnight navy night sky meets a luminous cyan ocean at a calm horizon. Subtle tiny stars and a few delicate constellation lines suggest inquiry and connection. One fluid cyan wave line moves across the lower half; a gentle restrained teal glow, ample breathing room, premium elegant editorial typography. Place large extremely legible exact text "SKYSEA" and beneath it smaller exact text "BUILD · TEST · UNDERSTAND" in clean silver-white lettering. Keep the text comfortably inside the central safe region; it must read at a GitHub profile width. The ocean and stars are evocative rather than busy, with depth and artistic wonder. Palette: midnight navy, deep indigo, cyan/teal accents, silver-white. Avoid robots, circuit-board clichés, fake metrics, badges, company establishment claims, extra words, watermarks, UI mockups, photographic people. Dark opaque background.
+Edited using the built-in Imagegen tool to remove the subtitle and display only the exact word **SkySea**. The user explicitly requested replacement of the previous banner. The existing night-sky, ocean, constellation, and luminous wave composition is retained.
+
+Use case: text-localization / precise-object-edit. Edit the provided SkySea profile banner. Make exactly these text changes: replace the large uppercase word with the exact mixed-case text "SkySea" (capital S, lowercase k y, capital S, lowercase e a); remove the entire smaller subtitle line completely, restoring the clean night-sky background where it was. The ONLY text anywhere in the image must be "SkySea". Keep it large, elegant, silver-white, legible and centrally placed in the same refined serif typographic style. Preserve the existing panoramic proportions and the same midnight navy starry sky, delicate constellation lines, luminous cyan ocean, calm horizon, flowing cyan wave-line, colors, lighting, depth, and overall composition. Do not add a subtitle, tagline, other words, logos, objects, borders, or watermarks. Keep the background opaque.
 
 ## Avatar — creative celestial ocean, current selection
 
