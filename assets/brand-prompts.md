@@ -31,3 +31,16 @@ magick skysea-avatar-creative.png -sampling-factor 4:4:4 -quality 95 -strip skys
 ```
 
 Verified file size: 671654 bytes, below 1,000,000 bytes.
+
+## Frontier banner — current selection
+
+File: `skysea-banner-frontier.png`
+
+Created with the built-in Imagegen tool using `skysea-banner-final.png` as the edit reference, with opaque background. This redesign supersedes the calm ocean banner. The only visible text is **SkySea**.
+
+Verified output: 2172 × 724 pixels; 2134892 bytes.
+
+Exact prompt:
+
+Use case: logo-brand / stylized-concept. Completely redesign this SkySea GitHub banner as an original ambitious deep-technology identity. Preserve only the name SkySea, panoramic approximately 3:1 format, and broad sea-meets-space association. REPLACE the current calm decorative scenery, serif typography and cyan sine-wave lines. Create a striking cinematic future-engineering scene with one monumental sculptural structure: an immense precisely engineered dark titanium open orbital arc rising from a storm-dark ocean and sweeping diagonally into a curved blue atmospheric horizon. Fine white and cyan energy runs inside its machined edge; a narrow luminous vertical fracture at the horizon feels like a threshold into the unknown. The water rises into delicate geometric sheets at the structure base, physically impossible but beautifully coherent. A faint distant planet limb and sparse stars establish scale. This is a poetic visualization of inventing the almost impossible, not a literal product claim. Use convincing architectural material detail, strong depth and directional lighting. Composition: asymmetrical editorial, large bold exact mixed-case word SkySea in the left 45 percent with generous dark negative space; sculptural focal point mainly in the right 55 percent and extending toward the horizon. Typography: a distinctive clean geometric extended sans-serif wordmark, strong contemporary technical character, beautifully spaced, bright silver-white, no serif, no italics, no generic sci-fi stencil gaps, no other letters or words. Palette: near-black graphite, cold silver-white, deep midnight blue, restrained electric cyan plus very subtle violet only inside the structure. Refined dramatic contrast, purposeful material detail, cinematic photographic 3D realism, original art direction rather than a generic neon wallpaper. Only visible text is exactly SkySea, spelled S-k-y-S-e-a. No slogan or subtitle, no Build/Test/Understand, no brand logos, no rockets, no human portraits, no robots/brains, no circuit-board clip art, no constellation diagram lines, no HUD overlays, no borders, no GitHub UI, no watermarks. Ensure main text and important structure stay within the safe middle 85 percent, full-width dark opaque image, panoramic 3:1 composition.
+
