@@ -1,4 +1,4 @@
-<img src="./assets/skysea-banner-frontier.png" alt="SkySea — a luminous structure rising from the ocean into space" width="100%">
+<img src="./assets/winged-banner.svg" alt="White wings over computer screens" width="100%">
 
 # SkySea
 
